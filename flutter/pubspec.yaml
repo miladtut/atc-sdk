@@ -1,0 +1,25 @@
+name: atc_sdk
+description: "ATC for Flutter: voice and video calls, presence, chat and RPC on top of LiveKit. Mirrors the web package @atc/sdk."
+version: 0.3.0
+topics:
+  - webrtc
+  - video-call
+  - chat
+  - livekit
+repository: https://github.com/miladtut/atc-sdk/tree/main/flutter
+issue_tracker: https://github.com/miladtut/atc-sdk/issues
+publish_to: none # remove this line to publish on pub.dev (not done yet)
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  livekit_client: ^2.15.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
